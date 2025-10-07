@@ -1,0 +1,16 @@
+id: ff8d4f6c-14f1-43e3-a059-c9211f9f78bd
+name: Domain
+type: domain
+description: Domain example
+namespace: Ca.CaepFlow.Domain
+interactions:
+- type: scenario
+  targetId: 96ae0034-455c-4a9b-bcbd-418bbab30810
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    component:
+      x: 140.5
+      y: 331.5
